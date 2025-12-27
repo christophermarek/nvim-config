@@ -1,0 +1,20 @@
+# Ignore Vim/Neovim temporary files
+*.swp
+*~
+.netrwhist
+.DS_Store
+
+# Ignore specific plugin management directories
+# Adjust these based on your specific plugin manager (e.g., Packer, Lazy, Vim-plug)
+plugged/*
+!plugged/.gitkeep  # Keep the 'plugged' directory tracked if you use vim-plug with this convention
+# Example for Packer/Lazy:
+# ~/.local/share/nvim/packer or lazy
+# ~/.cache/nvim
+
+# Ignore compiled Lua files
+*.lua.cache
+
+# Ignore other common cache/log files
+session/
+log/
